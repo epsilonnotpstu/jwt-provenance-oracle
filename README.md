@@ -1,8 +1,12 @@
 # Issuer-Provenance Oracles for JOSE/JWT Library Testing — Artifact
 
+![Python 3.12](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)
+![Paper: IEEE ICCIT 2026](https://img.shields.io/badge/Paper-IEEE%20ICCIT%202026-00629B)
+![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
+
 Artifact for the paper:
 
-> M. A. A. Pranto, N. H. Khokon, and G. M. M. Bashir, "Whose Token Is It? Issuer-Provenance Oracles for
+> M. A. A. Pranto, N. H. Khokun, and G. M. M. Bashir, "Whose Token Is It? Issuer-Provenance Oracles for
 > Low-False-Positive Testing of JOSE/JWT Libraries," in *Proc. 29th Int. Conf. on Computer and Information
 > Technology (IEEE ICCIT 2026)*, Cox's Bazar, Bangladesh, 2026.
 
@@ -69,3 +73,29 @@ network-isolated.
 
 Throughput and resource-oracle timings in the paper were measured on one laptop. They are not a cross-platform
 benchmark (paper Sec. VI).
+
+## Citation
+
+If you use this artifact, please cite the paper. Machine-readable metadata is in [`CITATION.cff`](CITATION.cff).
+
+```bibtex
+@inproceedings{pranto2026whosetoken,
+  author    = {Pranto, Md Afridi Alom and Khokun, Nazmul Hasan and Bashir, Golam Md. Muradul},
+  title     = {Whose Token Is It? Issuer-Provenance Oracles for Low-False-Positive Testing of {JOSE/JWT} Libraries},
+  booktitle = {Proceedings of the 29th International Conference on Computer and Information Technology (ICCIT)},
+  publisher = {IEEE},
+  address   = {Cox's Bazar, Bangladesh},
+  year      = {2026}
+}
+```
+
+## License
+
+The code in this artifact is released under the [MIT License](LICENSE).
+
+## Author
+
+**Md. Afridi Alom Pranto** — Faculty of Computer Science and Engineering, Patuakhali Science and Technology University (PSTU), Bangladesh
+GitHub: [@epsilonnotpstu](https://github.com/epsilonnotpstu)
+
+Co-authors of the paper: Nazmul Hasan Khokun and Golam Md. Muradul Bashir (PSTU).

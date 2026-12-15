@@ -1,0 +1,40 @@
+cff-version: 1.2.0
+message: "If you use this artifact, please cite the paper listed under preferred-citation."
+title: "Issuer-Provenance Oracles for JOSE/JWT Library Testing — Artifact"
+type: software
+license: MIT
+repository-code: "https://github.com/epsilonnotpstu/jwt-provenance-oracle"
+authors:
+  - family-names: Pranto
+    given-names: "Md Afridi Alom"
+    affiliation: "Patuakhali Science and Technology University"
+  - family-names: Khokun
+    given-names: "Nazmul Hasan"
+    affiliation: "Patuakhali Science and Technology University"
+  - family-names: Bashir
+    given-names: "Golam Md. Muradul"
+    affiliation: "Patuakhali Science and Technology University"
+keywords:
+  - JWT
+  - JOSE
+  - fuzzing
+  - test oracle
+  - differential testing
+preferred-citation:
+  type: conference-paper
+  title: "Whose Token Is It? Issuer-Provenance Oracles for Low-False-Positive Testing of JOSE/JWT Libraries"
+  authors:
+    - family-names: Pranto
+      given-names: "Md Afridi Alom"
+    - family-names: Khokun
+      given-names: "Nazmul Hasan"
+    - family-names: Bashir
+      given-names: "Golam Md. Muradul"
+  collection-title: "Proceedings of the 29th International Conference on Computer and Information Technology (ICCIT 2026)"
+  publisher:
+    name: IEEE
+  conference:
+    name: "29th International Conference on Computer and Information Technology (ICCIT 2026)"
+    city: "Cox's Bazar"
+    country: BD
+  year: 2026
